@@ -60,9 +60,7 @@ Selected vibe ──► Target feature profile ──► Scale ──► Nearest
 ```
 LatentSound/
 ├── app.py               # Streamlit app (data, model, UI)
-├── dataset.csv          # Spotify tracks dataset (not included, see below)
-├── sample_dataset.csv   # Optional synthetic fallback data
-├── requirements.txt
+├── dataset.csv          # Spotify tracks dataset 
 └── README.md
 ```
 
